@@ -1,6 +1,6 @@
 ### Default Messages Oct 2016 
 
-### Not Implemented Yet
+Status: **Not Implemented Yet**
 
 These are the requests that return **zero** or **one** entity:
 
