@@ -1,6 +1,6 @@
 ### Default Messages Oct 2016 
 
-Status: **Draft, Not implemented yet**
+Status: **Implemented in next branch**
 
 These are the requests that return **zero** or **one** entity:
 
