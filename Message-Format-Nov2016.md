@@ -36,3 +36,9 @@ The **completed** and **posted** keys are timestamps with this pattern: `"yyyy-M
 #####Save Transaction
 The response is a single JSON string, the transaction id.
 
+
+#####User Information
+The following user related keys may be sent:
+
+username: The username that the user uses to login in
+userId: The UUID used by OBP API to reference the user
