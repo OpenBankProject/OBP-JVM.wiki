@@ -43,7 +43,6 @@ The following user related keys may be sent:
 |Key | Description |
 |----|----|
 | `username` | `The username that the user uses to login in` |
-| `userId` | `The UUID used by OBP API to reference the user
-` |
+| `userId` | `The UUID used by OBP API to reference the user` |
 
 
